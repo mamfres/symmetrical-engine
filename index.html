@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My First Code</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px;
+      font-family: Verdana, sans-serif;
+      background: #0d2137;
+      color: #e8f1f8;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 600px;
+      margin: auto;
+    }
+    h1 {
+      font-size: 2.2rem;
+      color: #5eead4;
+      margin-bottom: 8px;
+    }
+    h2 {
+      margin-top: 32px;
+      border-bottom: 2px solid #5eead4;
+    }
+    button {
+      padding: 12px 20px;
+      margin: 4px 0;
+      border: none;
+      border-radius: 6px;
+      background: #5eead4;
+      color: #0d2137;
+      font-size: 1rem;
+    }
+    #message {
+      font-weight: bold;
+      min-height: 1.6em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello, this is my first code!</h1>
+    <p>I am learning HTML, CSS and JavaScript using GitHub Codespaces.</p>
+
+    <h2>About me</h2>
+    <p>I am a computer science student with an interest in cyber security.</p>
+
+    <h2>What I want to learn</h2>
+    <ul>
+      <li>How websites are built</li>
+      <li>How to write clean code</li>
+      <li>How to keep websites safe</li>
+    </ul>
+
+    <h2>Try my button</h2>
+    <button id="cheer">Tap me</button>
+    <p id="message"></p>
+
+    <h2>Safety tips</h2>
+    <ol>
+      <li>Use a strong, different password for each account.</li>
+      <li>Turn on two-factor authentication.</li>
+      <li>Check links before you tap them.</li>
+    </ol>
+
+    <p>Thanks for visiting my page.</p>
+  </main>
+
+  <script>
+    const button = document.getElementById("cheer");
+    const message = document.getElementById("message");
+    let taps = 0;
+
+    button.addEventListener("click", function () {
+      taps = taps + 1;
+      message.textContent = "You tapped " + taps + " time(s). Keep coding!";
+    });
+  </script>
+</body>
+</html>
